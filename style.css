@@ -1,0 +1,26 @@
+   /* Custom colors */
+  :root {
+    --primary-green: #2d5a27;
+    --secondary-green: #4a7c59;
+    --light-green: #7fb069;
+    --accent-gold: #3769d4;
+    --neutral-gray: #f8f9fa;
+    --dark-gray: #343a40;
+    --white: #ffffff;
+  }
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--dark-gray);
+  }
+  /* Scrollbar for better UX */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--neutral-gray);
+  }
+  ::-webkit-scrollbar-thumb {
+    background-color: var(--primary-green);
+    border-radius: 10px;
+  }
